@@ -1,0 +1,615 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+  transition: 0.3s;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: #222;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  margin: 10px;
+  display: inline-block;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* Dark Mode */
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark nav {
+  background: #000;
+}
+
+.dark .project-card {
+  background: #222;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Gradient Background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: 0.4s;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd369;
+}
+
+/* Sections */
+.section {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+/* Home Section */
+#home h1 {
+  font-size: 45px;
+}
+
+#home span {
+  color: #ffd369;
+}
+
+#home p {
+  margin-top: 10px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* Skills List */
+#skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#skills li {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+/* Project Cards */
+.project-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, textarea {
+  width: 300px;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+/* Dark Mode */
+.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Gradient Background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: 0.4s;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd369;
+}
+
+/* Sections */
+.section {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+/* Home Section */
+#home h1 {
+  font-size: 45px;
+}
+
+#home span {
+  color: #ffd369;
+}
+
+#home p {
+  margin-top: 10px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* Skills List */
+#skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#skills li {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+/* Project Cards */
+.project-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, textarea {
+  width: 300px;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+/* Dark Mode */
+.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Gradient Background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: 0.4s;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd369;
+}
+
+/* Sections */
+.section {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+/* Home Section */
+#home h1 {
+  font-size: 45px;
+}
+
+#home span {
+  color: #ffd369;
+}
+
+#home p {
+  margin-top: 10px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* Skills List */
+#skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#skills li {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+/* Project Cards */
+.project-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, textarea {
+  width: 300px;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+/* Dark Mode */
+.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Gradient Background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: 0.4s;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffd369;
+}
+
+/* Sections */
+.section {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+/* Home Section */
+#home h1 {
+  font-size: 45px;
+}
+
+#home span {
+  color: #ffd369;
+}
+
+#home p {
+  margin-top: 10px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* Skills List */
+#skills ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+#skills li {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+/* Project Cards */
+.project-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, textarea {
+  width: 300px;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd369;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+/* Dark Mode */
+.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
